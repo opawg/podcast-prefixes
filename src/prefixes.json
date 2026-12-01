@@ -329,7 +329,7 @@
         "prefixprivacyurl": "https:\/\/podseo.com\/hoprfm\/privacy\/"
     },
     {
-        "prefixpattern": "tracking.swap.fm",
+        "prefixpattern": "swap.fm",
         "prefixname": "Swap",
         "iab": "0",
         "abilities_stats": "1",
